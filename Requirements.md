@@ -33,3 +33,13 @@
 * Automatic book status tracking (Available, Borrowed, Reserved).
 
 * Notifications to members for due dates, overdue books, or available reservations (Will try or for future may be).
+
+
+# Non-Functional Requirements
+
+* System must respond to actions quickly (borrow or reserve).
+* Secure login with username and password for all users.
+* Maintain encapsulation and object-oriented design principles.
+* Track borrowed and reserved books with accurate status updates.
+* Maximum of 5 books per member at a time.
+* System must be maintainable and extendable for future features.
