@@ -1,0 +1,3 @@
+### Welcome to my SLMS wiki!
+
+This Smart Library Management System (SLMS) aims to update the conventional libraries by offering a more productive, systematic and user friendly digital approach. The system is easily embeddable in user sites (terminal for now) where it enables book searches. The SLMS implements a scalable, maintainable and logically organized design through the **encapsulation, inheritance and polymorphism** features of Object Oriented Programming. This combination facilitates resource management improvements, the enhancement of user experience and allows the library to run more accurately, quickly, and reliably.
