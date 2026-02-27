@@ -1,3 +1,4 @@
+```
 FUNCTION login(username, password)
 
    IF username matches AND password matches THEN
@@ -7,3 +8,4 @@ FUNCTION login(username, password)
      RETURN false
 
 END FUNCTION
+```
