@@ -1,3 +1,4 @@
+```
 START
   Initialize Library with 10 books
   Initialize Users:
@@ -26,3 +27,4 @@ START
 
   WHILE choice != 0
 END
+```
