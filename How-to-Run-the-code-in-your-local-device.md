@@ -1,32 +1,5 @@
 # How to Run the SLMS Project
 
-## Project Structure
-
-```
-SLMS/
-├── include/          ← Header files (.h)
-│   ├── Admin.h
-│   ├── Book.h
-│   ├── Librarian.h
-│   ├── Library.h
-│   ├── Member.h
-│   ├── Notification.h
-│   ├── PasswordUtil.h
-│   └── User.h
-├── src/              ← Source files (.cpp)
-│   ├── Admin.cpp
-│   ├── Book.cpp
-│   ├── Librarian.cpp
-│   ├── Library.cpp
-│   ├── Member.cpp
-│   ├── Notification.cpp
-│   ├── PasswordUtil.cpp
-│   ├── User.cpp
-│   └── main.cpp
-├── obj/              ← Compiled object files (auto-generated)
-├── Makefile
-└── slms              ← Executable (after build)
-```
 
 ## Prerequisites
 
@@ -48,7 +21,7 @@ Open **Terminal** and run:
 xcode-select --install
 ```
 
-A popup will appear — click **Install** and wait for it to finish.
+A popup will appear - click **Install** and wait for it to finish.
 
 ### Step 2: Verify installation
 
@@ -105,7 +78,7 @@ pacman -S mingw-w64-ucrt-x86_64-gcc make
 
 ### Step 2: Add to System PATH
 
-1. Open **Settings** → **System** → **About** → **Advanced system settings**
+1. Open **Settings** -> **System** -> **About** -> **Advanced system settings**
 2. Click **Environment Variables**
 3. Under **System variables**, find `Path` and click **Edit**
 4. Click **New** and add: `C:\msys64\ucrt64\bin`
