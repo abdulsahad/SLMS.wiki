@@ -168,3 +168,6 @@ Members must **Sign Up** (option 2 on the main menu) before logging in.
 | `make: command not found` | Install make via Xcode CLI tools or MSYS2 |
 | `make: *** No targets specified` | Make sure you're in the SLMS root directory |
 | Build errors about missing headers | Ensure you're in the folder that contains `Makefile`, `include/`, and `src/` |
+
+## Compiler and Make setup for windows
+[video](https://github.com/abdulsahad/SLMS/blob/main/Videos%20_%20Library%20_%20Loom%20-%2013%20March%202026.mp4)
