@@ -1,1 +1,1 @@
-Welcome to the SLMS wiki!
+![alt](https://github.com/abdulsahad/SLMS/blob/main/SLMS%20Image.png)
