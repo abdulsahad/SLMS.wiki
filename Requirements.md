@@ -18,7 +18,7 @@
 
 * Remove books from the system.
 
-* Generate simple reports, e.g., list of overdue books.
+* Generate simple reports, e.g. list of overdue books.
 
 * Handle borrow and reservation requests.
 
